@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Part-2</title>
+
+    <style>
+/* this is css class */
+.active {         
+    background-color: green;
+    color: white;
+   border-radius: 10px;
+   padding: 10px;
+   /* margin-top: 12px; */
+}
+</style>  
+
+</head>
+<body>
+
+    <div id="container">j</div>
+    
+</body>
+
+<!-- 
+<script>
+    const btn=document.querySelector('#btn');
+    
+    btn.addEventListener('click',function(){  //known as callback
+       //btn.classList.toggle('active');//on / off
+       btn.innerHTML =  "<h1>Welcome</h1><p>This is paragraph</p>";
+    //    btn.innerText chnage onlu text
+
+// classList has toggle,add,remove
+
+    })
+</script> -->
+
+
+
+<script>
+const container = document.getElementById("container");
+
+// 1. Create element
+const p = document.createElement("p");
+
+// 2. Add content
+p.innerText = "Hello, I am created using JS";
+
+// 3. Add to DOM
+container.appendChild(p);
+</script>
+
+
+</html>

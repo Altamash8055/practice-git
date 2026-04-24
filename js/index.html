@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS + Tailwind Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-500 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white p-8 rounded-xl shadow-lg text-center w-80">
+    <h1 class="text-2xl font-bold mb-4 ">Like Button</h1>
+
+    <button id="Likebutton" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-800 transition" >
+      Like
+    </button>
+
+    <p id="status" class="mt-4 text-gray-600">
+      Not liked
+    </p>
+  </div> 
+
+                          <!--This is Java Script  -->
+
+
+  <script>
+    const likeBtn = document.getElementById("Likebutton");
+    const statusText = document.getElementById("status");
+
+    let liked = false;
+
+    likeBtn.addEventListener("click", () => {
+      liked = !liked;
+
+      if (liked) {
+        statusText.innerText = "I Love You❤️";
+        statusText.classList.remove("text-gray-600");
+        statusText.classList.add("text-green-600");
+        likeBtn.innerText = "Unlike";
+      } else {
+        statusText.innerText = "Not liked";
+        statusText.classList.remove("text-green-600");
+        statusText.classList.add("text-gray-600");
+        likeBtn.innerText = "Like";
+      }
+    });
+  </script>
+
+ <!-- classList in js is the property that returns the class name of an element as a DOMTokenList object. It allows you to add, remove, and toggle CSS classes on an element easily. -->
+ 
+</body>
+</html>

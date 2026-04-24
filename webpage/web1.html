@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Load Bad Grunge font -->
+  <style>
+    @font-face {
+      font-family: 'BadGrunge';
+      src: url('./BAD_GRUNGE.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+  </style>
+
+  <!-- Extend Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            badgrunge: ['BadGrunge'],
+          },
+        },
+      },
+    }
+  </script>
+
+<script>
+ module.exports = {
+  content: ['./src/**/*.{js,jsx,ts,tsx,html}'],
+  theme: {
+    extend: {
+      keyframes: {
+        blink: {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0' },
+        },
+      },
+      animation: {
+        blink: 'blink 1s step-start infinite',
+      },
+    },
+  },
+}
+</script>
+</head>
+
+<body
+  class="relative min-h-screen bg-cover bg-center"
+  style="background-image: url('./cyber.jpg');"
+  
+>
+
+<nav class="w-full  shadow px-6 py-4 flex items-center justify-between">
+
+  <!-- Left: Logo + hover name -->
+  <div class="relative flex items-center group overflow-hidden">
+
+    <!-- Logo badge -->
+    <div
+      class="h-12 w-12 z-10 flex items-center justify-center
+             rounded-full bg-orange-600 text-white
+             font-badgrunge text-xl tracking-widest">
+      AS
+    </div>
+
+    <!-- Sliding name -->
+    <span
+      class="ml-3 whitespace-nowrap
+             font-badgrunge text-5xl text-blue-300
+             max-w-0 overflow-hidden
+             transition-all duration-1000 ease-in-out
+             group-hover:max-w-xs">
+       Sayyed Altamash
+    </span>
+
+  </div>
+
+  <!-- Right: Social / contact links -->
+  <div class="flex items-center space-x-6">
+    <a href="#contact"
+       class="text-gray-500 hover:text-blue-700 font-medium">
+      Contact
+    </a>
+
+    <a href="https://wa.me/1234567890" target="_blank"
+       class="text-gray-500 hover:text-green-600 font-medium">
+      WhatsApp
+    </a>
+
+    <a href="https://instagram.com/yourusername" target="_blank"
+       class="text-gray-500 hover:text-pink-700 font-medium">
+      Instagram
+    </a>
+  </div>
+
+</nav>
+
+
+
+  <!-- Name section -->
+  <div class="absolute left-4  bottom-4 w-3/5 h-40 flex items-center justify-center">
+    <h1 class="tracking-wider font-badgrunge text-8xl font-bold  [-webkit-text-stroke:2px_orange-500]
+     
+  hover:text-orange-500 transition" >
+    CYBER<br />
+    SECURITY
+    </h1>
+  </div>
+
+  <div class="absolute text-2xl flex item-center justify-center  right-4 w-1/5 h-20 bottom-4 flex items-center justify-center">
+    <h4 class="text-3xl text-orange-200 animate-blink">Developer</h4>
+
+
+
+</h1>
+</body>
+</html>

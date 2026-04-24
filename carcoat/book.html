@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Service | AutoCoat Pro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-gray-100">
+
+<nav class="flex justify-between items-center px-6 py-4 bg-black">
+  <h1 class="text-xl font-bold text-orange-500">AutoCoat Pro</h1>
+  <div class="space-x-6">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </div>
+</nav>
+
+<section class="py-24 px-6 max-w-xl mx-auto">
+  <h2 class="text-3xl font-bold mb-8 text-center">
+    Book Car Coating Service
+  </h2>
+
+  <form id="bookingForm" class="space-y-4">
+    <input required name="name" placeholder="Full Name"
+      class="w-full p-3 rounded bg-gray-900 border border-gray-700">
+
+    <input required name="phone" placeholder="Contact Number"
+      class="w-full p-3 rounded bg-gray-900 border border-gray-700">
+
+    <input required name="address" placeholder="Address"
+      class="w-full p-3 rounded bg-gray-900 border border-gray-700">
+      <input required name="mapLocation"placeholder="Google Maps Location Link (Paste here)"
+      class="w-full p-3 rounded bg-gray-900 border border-gray-700"
+/>
+
+
+    <input required name="location" placeholder="City / Area"
+      class="w-full p-3 rounded bg-gray-900 border border-gray-700">
+
+    <textarea required name="workplace"
+      placeholder="Where should we work? (Home / Office / Garage)"
+      class="w-full p-3 rounded bg-gray-900 border border-gray-700"></textarea>
+
+    <button
+      class="w-full bg-orange-500 py-3 rounded text-lg hover:bg-orange-600">
+      Submit Booking
+    </button>
+  </form>
+</section>
+<!-- Sticky Contact Buttons -->
+<div class="fixed bottom-6 right-6 flex flex-col gap-3 z-50">
+
+  <!-- WhatsApp -->
+  <a
+    href="https://wa.me/919970536794"
+    target="_blank"
+    class="bg-green-500 text-white px-5 py-3 rounded-full shadow-lg hover:bg-green-600 flex items-center gap-2"
+  >
+    📲 WhatsApp
+  </a>
+
+  <!-- Call -->
+  <a
+    href="tel:+919970536794"
+    class="bg-orange-500 text-black px-5 py-3 rounded-full shadow-lg hover:bg-orange-600 flex items-center gap-2"
+  >
+    📞 Call Now
+  </a>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
